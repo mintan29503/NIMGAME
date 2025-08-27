@@ -1,0 +1,62 @@
+.button:hover {
+	-fx-translate-x: -2px;
+	-fx-translate-y: -2px;
+	-fx-cursor: hand;
+	
+}
+
+.text-area {
+    -fx-control-inner-background: black;
+    -fx-background-color: black; /* Đặt màu nền ngoài cùng */
+    -fx-border-style: none; /* Loại bỏ phong cách viền */
+    -fx-border-width: 0; /* Đặt chiều rộng viền là 0 */
+    -fx-border-insets: 0; /* Loại bỏ khoảng cách của viền */
+    -fx-padding: 0; /* Đặt padding thành 0 để viền không hiển thị */
+    -fx-font-family: "ArcadeClassic";
+    -fx-font-size: 20;
+    -fx-text-fill: white; /* Đặt màu chữ */
+}
+
+.text-area:focused {
+    -fx-border-color: transparent;
+    -fx-background-color: black; /* Đặt lại nền đen khi có tiêu điểm */
+}
+
+.frame {
+	-fx-background-color: black;
+}
+
+.button {
+	-fx-background-color: transparent;
+	-fx-text-fill: white;
+}
+
+.Label {
+	-fx-text-fill: white;
+}
+
+#notify {
+	-fx-text-fill: red;
+}
+
+.spinner .text-field {
+    -fx-font-family: 'Arcade Classic'; /* Ensure the font is consistent if Arcade Classic is installed */
+    -fx-font-size: 14px; /* Adjust the size as needed */
+}
+
+/* Style for Radio Buttons */
+.radio-button .dot {
+    -fx-background-color: black, white; /* White center with black outline */
+    -fx-background-insets: 0, 1;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: white, black; /* Black center when selected, white outline */
+    -fx-background-insets: 0, 1;
+}
+.imageMusic {
+-fx-background-radius: 50%; /* Tạo hình tròn */
+    -fx-background-color: transparent; /* Đảm bảo nền trong suốt */
+    -fx-padding: 10; /* Đệm xung quanh hình ảnh */
+}
+

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="700.0" prefWidth="1000.0" styleClass="frame" stylesheets="@../css/styles.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.java.com.nim.controller.ruleController">
+   <children>
+      <TextArea fx:id="taRule" layoutX="14.0" layoutY="14.0" prefHeight="626.0" prefWidth="974.0" styleClass="text-area" stylesheets="@../css/styles.css">
+         <font>
+            <Font name=".VnHelvetInsH Medium" size="20.0" />
+         </font></TextArea>
+      <Button fx:id="btnBack" layoutX="465.0" layoutY="650.0" mnemonicParsing="false" onAction="#back" style="-fx-background-color: transparent;" text="Back" textFill="WHITE">
+         <font>
+            <Font name="ArcadeClassic" size="25.0" />
+         </font></Button>
+   </children>
+</AnchorPane>
